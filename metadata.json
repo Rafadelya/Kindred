@@ -1,0 +1,6 @@
+{
+  "name": "Управление Дружбой (FRM)",
+  "description": "Мобильное приложение для осознанного и системного поддержания дружеских и личных отношений с умной системой напоминаний и советами от искусственного интеллекта.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
